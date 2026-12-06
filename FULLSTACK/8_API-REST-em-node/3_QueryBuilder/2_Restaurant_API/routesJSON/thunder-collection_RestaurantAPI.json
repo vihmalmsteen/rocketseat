@@ -1,0 +1,255 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "RestaurantAPI",
+    "collectionId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+    "dateExported": "2024-11-20T00:13:29.612Z",
+    "version": "1.2",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "5f052ea6-bb78-4c51-8d7d-78bcdcdaa80f",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "products GET",
+            "url": "localhost:3333/products",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2024-11-19T19:59:45.480Z",
+            "modified": "2024-11-19T19:59:45.480Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"name\":\"vitor\", \n  \"email\":\"vitor@email.com\"\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "49d32a11-56bf-4ee6-af6e-7a014a3fae20",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "products SHOW",
+            "url": "localhost:3333/products/28",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2024-11-19T20:01:08.074Z",
+            "modified": "2024-11-19T20:01:08.074Z",
+            "headers": []
+        },
+        {
+            "_id": "05abf91f-72e9-40e2-9c38-5ab5bbfbd865",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "products POST",
+            "url": "localhost:3333/products",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2024-11-19T20:02:58.259Z",
+            "modified": "2024-11-19T20:02:58.259Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"name\":\"Feijoada da casa\",\n  \"price\":120.55\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "c159a64a-2913-4e80-bfc3-4fa38c3a3bc8",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "products DELETE",
+            "url": "localhost:3333/products/37",
+            "method": "DELETE",
+            "sortNum": 40000,
+            "created": "2024-11-19T20:04:05.426Z",
+            "modified": "2024-11-19T20:04:05.426Z",
+            "headers": []
+        },
+        {
+            "_id": "3fe25624-baaa-401c-9621-7cca7a1d4c4b",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "products PUT",
+            "url": "localhost:3333/products/26",
+            "method": "PUT",
+            "sortNum": 50000,
+            "created": "2024-11-19T20:06:07.979Z",
+            "modified": "2024-11-19T20:06:07.979Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"name\": \"Nhoque 4 queijos\",\n  \"price\": 52.90\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "43cce54a-c06d-4190-9cae-510aa87b8a93",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "tables GET",
+            "url": "localhost:3333/tables",
+            "method": "GET",
+            "sortNum": 60000,
+            "created": "2024-11-19T20:23:16.500Z",
+            "modified": "2024-11-19T20:23:16.500Z",
+            "headers": []
+        },
+        {
+            "_id": "95e1953b-4ea8-44c8-8276-4453953f4848",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "tables POST",
+            "url": "localhost:3333/tables",
+            "method": "POST",
+            "sortNum": 70000,
+            "created": "2024-11-19T20:25:23.076Z",
+            "modified": "2024-11-19T20:25:23.076Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"table_number\":6\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "f54a9d1d-ce64-44c6-84ed-be2474aa42cc",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "tables DELETE",
+            "url": "localhost:3333/tables/7",
+            "method": "DELETE",
+            "sortNum": 80000,
+            "created": "2024-11-19T20:26:40.748Z",
+            "modified": "2024-11-19T20:26:40.748Z",
+            "headers": []
+        },
+        {
+            "_id": "cd113b71-f49d-4924-9064-9f0be14d1915",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "tables PUT",
+            "url": "localhost:3333/tables/5",
+            "method": "PUT",
+            "sortNum": 90000,
+            "created": "2024-11-19T20:28:52.396Z",
+            "modified": "2024-11-19T20:28:52.396Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"table_number\":5\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "02750cff-29bf-464c-b8d6-cc393ab337ea",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "sessions GET",
+            "url": "localhost:3333/sessions",
+            "method": "GET",
+            "sortNum": 100000,
+            "created": "2024-11-19T20:29:53.021Z",
+            "modified": "2024-11-19T20:29:53.021Z",
+            "headers": []
+        },
+        {
+            "_id": "1eb41cb4-a710-4208-95cc-dc0b66f9e3e4",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "sessions POST",
+            "url": "localhost:3333/sessions",
+            "method": "POST",
+            "sortNum": 110000,
+            "created": "2024-11-19T20:31:03.461Z",
+            "modified": "2024-11-19T20:31:03.461Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"table_id\":5\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "3b0aacb5-643d-4f87-81f3-aaf7072f995b",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "sessions PATCH",
+            "url": "localhost:3333/sessions/2",
+            "method": "PATCH",
+            "sortNum": 120000,
+            "created": "2024-11-19T20:33:00.149Z",
+            "modified": "2024-11-19T20:33:00.149Z",
+            "headers": []
+        },
+        {
+            "_id": "a9dac5f6-6c6c-4286-bcbb-7335736f8aac",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "orders GET",
+            "url": "localhost:3333/orders/3",
+            "method": "GET",
+            "sortNum": 130000,
+            "created": "2024-11-19T20:34:37.773Z",
+            "modified": "2024-11-19T20:42:13.721Z",
+            "headers": []
+        },
+        {
+            "_id": "c15089a8-50c7-4a47-83a1-826248936144",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "orders total SHOW",
+            "url": "localhost:3333/orders/show/2",
+            "method": "GET",
+            "sortNum": 140000,
+            "created": "2024-11-19T20:36:52.872Z",
+            "modified": "2024-11-19T20:36:52.872Z",
+            "headers": []
+        },
+        {
+            "_id": "bd3f197a-f555-43c1-9266-b6af352a7955",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "orders POST",
+            "url": "localhost:3333/orders/",
+            "method": "POST",
+            "sortNum": 150000,
+            "created": "2024-11-19T20:43:02.070Z",
+            "modified": "2024-11-19T20:43:02.070Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"session_id\":3,\n  \"product_id\":[28],\n  \"quantity\":[1]\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "3ad00f94-3b4e-467e-a76d-aa006d8c4fa8",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "orders DELETE",
+            "url": "localhost:3333/orders/1",
+            "method": "DELETE",
+            "sortNum": 160000,
+            "created": "2024-11-20T00:09:27.256Z",
+            "modified": "2024-11-20T00:09:27.256Z",
+            "headers": []
+        },
+        {
+            "_id": "5edd69b4-a7ca-49c0-a1e2-39601ef7e2d2",
+            "colId": "dfd2d50c-b58a-40d8-b4a3-441d9e417d3f",
+            "containerId": "",
+            "name": "orders PUT",
+            "url": "localhost:3333/orders/1",
+            "method": "PUT",
+            "sortNum": 170000,
+            "created": "2024-11-20T00:13:09.640Z",
+            "modified": "2024-11-20T00:13:09.640Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"session_id\":1,\n  \"product_id\":28,\n  \"quantity\":1,\n  \"price\":50\n}",
+                "form": []
+            }
+        }
+    ],
+    "ref": "MNubHk_t8s5lKvw1s_zWN38a8KB475veJDheEFzn6MN4NgCOoQQTEp9g0iOsVQAUBVcXdA2ANrM6Wr27s5V4Bw"
+}

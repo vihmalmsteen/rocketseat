@@ -1,0 +1,71 @@
+#second-section {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    gap: 8px;
+    justify-content: center;
+}
+
+#second-section p {
+    color: var(--gray-400);
+    font-size: var(--text-md-size);
+    line-height: var(--text-md-line-height);
+}
+
+#second-section h3 {
+    color: var(--gray-600);
+    font-family: var(--font-family-asap);
+    font-size: var(--title-size-md);
+    line-height: var(--title-line-height-md);
+    font-weight: var(--title-weight-md);
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    align-self: center;
+}
+
+.projects section {
+    background-color: var(--gray-300);
+    border-radius: 8px;
+    padding: 12px;
+    width: 330px;
+    height: 240px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.projects section:hover {
+    transition: 0.3s;
+    border: 1px solid var(--gray-400);
+}
+.projects section:active {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+.projects section img {
+    width: 306px;
+    height: 136px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.projects section h4 {
+    font-family: var(--font-family-inconsolata);
+    color: var(--gray-600);
+    font-size: var(--title-size-sm);
+    line-height: var(--title-line-height-sm);
+    font-weight: var(--title-weight-sm);
+}
+
+.projects section p {
+    font-family: var(--font-family-asap);
+    color: var(--gray-400);
+    font-size: var(--text-sm-size);
+    line-height: var(--text-sm-line-height);
+}

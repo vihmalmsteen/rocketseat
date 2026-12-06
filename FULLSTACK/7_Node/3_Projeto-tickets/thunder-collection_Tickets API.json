@@ -1,0 +1,94 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "Tickets API",
+    "collectionId": "1b0b241c-db62-4b0a-b9fe-f553f5bd8df1",
+    "dateExported": "2024-11-11T01:33:07.601Z",
+    "version": "1.2",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "3027bbd5-d048-48ab-8adc-48fb5f83d664",
+            "colId": "1b0b241c-db62-4b0a-b9fe-f553f5bd8df1",
+            "containerId": "",
+            "name": "tickets - CREATE",
+            "url": "localhost:3500/tickets",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2024-11-10T22:38:23.318Z",
+            "modified": "2024-11-11T01:22:29.196Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"equipment\":\"Impressora\",\n  \"description\":\"Não imprime\",\n  \"user_name\":\"Calígola\"\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "2d456d50-7705-45c9-a506-7c599eebcae8",
+            "colId": "1b0b241c-db62-4b0a-b9fe-f553f5bd8df1",
+            "containerId": "",
+            "name": "tickets - READ",
+            "url": "localhost:3500/tickets",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2024-11-10T23:10:07.217Z",
+            "modified": "2024-11-10T23:51:47.492Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "status",
+                    "value": "closed",
+                    "isDisabled": true,
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "ff7d44f5-4a1f-43ff-b4ab-25058d78db0e",
+            "colId": "1b0b241c-db62-4b0a-b9fe-f553f5bd8df1",
+            "containerId": "",
+            "name": "tickets - UPDATE",
+            "url": "localhost:3500/tickets/507be262-c6fc-4d29-8d4d-b1382196c6b3",
+            "method": "PUT",
+            "sortNum": 40000,
+            "created": "2024-11-10T23:51:10.373Z",
+            "modified": "2024-11-11T00:21:02.645Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"equipment\":\"webcam\",\n  \"description\":\"black screen.\"\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "2fffc1cc-3d71-4899-955b-a53655c53683",
+            "colId": "1b0b241c-db62-4b0a-b9fe-f553f5bd8df1",
+            "containerId": "",
+            "name": "tickets - PATCH status",
+            "url": "localhost:3500/tickets/3c4a6cec-d924-473d-880f-9a01f808467e/close",
+            "method": "PATCH",
+            "sortNum": 50000,
+            "created": "2024-11-11T00:23:40.312Z",
+            "modified": "2024-11-11T01:23:08.102Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"solution\":\"Eq limpado\"\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "559c4719-e9af-493f-a3a0-98bf9f61f6e8",
+            "colId": "1b0b241c-db62-4b0a-b9fe-f553f5bd8df1",
+            "containerId": "",
+            "name": "tickets - DELETE",
+            "url": "localhost:3500/tickets/abf9fb42-3c0c-4b19-b730-5d87c9972d9e",
+            "method": "DELETE",
+            "sortNum": 60000,
+            "created": "2024-11-11T01:27:18.789Z",
+            "modified": "2024-11-11T01:32:04.610Z",
+            "headers": []
+        }
+    ],
+    "ref": "eIAhlfTgmLDKGuesKDApR4S3LLjqBqUpgXQY9WmJS-_6v8d1UFqLa4ib2R7929ZbAxehIh0zhgBYJxPANCPTWw"
+}

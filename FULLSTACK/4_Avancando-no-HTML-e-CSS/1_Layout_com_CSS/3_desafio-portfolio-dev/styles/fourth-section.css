@@ -1,0 +1,66 @@
+#fourth-section {
+    height: 100vh;
+    width: 100vw;
+    background-image: url(../assets/bg.png);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-net {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--gray-600);
+    gap: 16px;
+}
+
+.subnet {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    width: 400px;
+    height: 68px;
+    background-color: var(--gray-300);
+    border-radius: 8px;
+    padding: 24px;
+    justify-content: space-between
+}
+
+.subnet div {
+    display: flex;
+    align-items: center;
+}
+
+.text-job p:nth-child(1) {
+    color: #BB72E9;
+    font-family: var(--font-family-inconsolata);
+}
+
+.text-job p:nth-child(2) {
+    font-size: 24px;
+    font-family: var(--font-family-asap);
+    line-height: var(--text-md-line-height);
+    font-weight: bold;
+    color: var(--gray-600);
+}
+
+.text-job p:nth-child(3) {
+    margin-bottom: 48px;
+}
+
+.social-net .subnet:nth-child(1):hover {border: 1px solid var(--blue);}
+.subnet:nth-child(1):hover {color: var(--blue);}
+
+.social-net .subnet:nth-child(2):hover {border: 1px solid var(--purple);}
+.subnet:nth-child(2):hover {color: var(--purple);}
+
+.social-net .subnet:nth-child(3):hover {border: 1px solid var(--green);}
+.subnet:nth-child(3):hover {color: var(--green);}
+
+.social-net .subnet:nth-child(4):hover {border: 1px solid var(--yellow);}
+.subnet:nth-child(4):hover {color: var(--yellow);}
+

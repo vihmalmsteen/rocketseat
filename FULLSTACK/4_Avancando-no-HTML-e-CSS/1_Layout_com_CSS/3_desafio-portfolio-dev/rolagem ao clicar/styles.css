@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    background: white;
+    width: 100%;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.section {
+    height: 800px; /* Altura para demonstrar a rolagem */
+    padding: 20px;
+    border: 1px solid #ccc;
+    margin: 20px 0;
+    background-color: #f9f9f9;
+}

@@ -1,0 +1,64 @@
+#third-section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 56px;
+}
+
+#third-section p:nth-child(1) {
+    color:#E3646E;
+    font-size: var(--text-md-size);
+    font-family: 'inconsolata', monospace;
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+#third-section p:nth-child(2) {
+    color: var(--gray-600);
+    font-size: var(--title-size-md);
+    font-family: 'asap', sans-serif;
+    margin: 16px auto;
+}
+
+.tec-business {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+
+.tec-business section {
+    border-radius: 8px;
+    background-color: var(--gray-300);
+    width: 280px;
+    height: 155px;
+    margin: 16px;
+    justify-content: center;
+    align-items: center;
+    font-size: var(--text-md-size);
+    font-family: 'inconsolata', monospace;
+    color: var(--gray-600);
+    margin-top: 6px;
+    margin-bottom: 6px;
+    text-align: left;
+    padding: 16px;
+    transition: all 0.5s;
+}
+
+.tec-business section:hover {
+    background-color: var(--gray-400);
+    transition: 0.5s;
+    > p {
+        color: var(--gray-300);
+    }
+}
+
+.tec-business section img {
+    margin: 10px auto;
+}
+
+.section p:nth-child(3) {
+    color: var(--gray-400);
+    margin-top: 16px;
+}

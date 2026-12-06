@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* fontes: tipografia 1 (titles)*/
+    --font-family-asap: "Asap", sans-serif;
+    --title-line-height-lg: 120%;
+    --title-weight-lg: bold;
+    --title-size-md: 20px;
+    --title-size-lg: 56px;
+    --title-line-height-md: 120%;
+    --title-weight-md: bold;
+    --title-size-sm: 18px;
+    --title-line-height-sm: 120%;
+    --title-weight-sm: bold;
+    
+    /* fontes: tipografia 2 (subtitles)*/
+    --font-family-maven: "Maven Pro", sans-serif;
+    --subtitle--size: 20px;
+    --subtitle-line-height: 120%;
+
+    /* fontes: tipografia 3 (texts)*/
+    --font-family-inconsolata: "Inconsolata", monospace;
+    --text-md-size: 16px;
+    --text-md-line-height: 140%;
+    --text-sm-size: 14px;
+    --text-sm-line-height: 140%;
+
+    /* cores: principal*/
+    --red: #E3646E;
+    --purple: #BB72E9;
+    --blue: #3996DB;
+    --green: #82BC4F;
+    --yellow: #EABD5F;
+    /* cores: base*/
+    --gray-100: #0D0E11;
+    --gray-200: #16181D;
+    --gray-300: #292C34;
+    --gray-400: #878EA1;
+    --gray-500: #C0C4CE;
+    --gray-600: #E2E4E9;
+}
+
+body {
+    width: 100vw;
+    background-color: var(--gray-200);
+    display: grid;
+    justify-content: center;
+    text-align: center;
+}
+

@@ -1,0 +1,27 @@
+No packages.json:
+
+1.: "server-hairday": "json-server --watch FULLSTACK/5_JavaScript/3_Antes-do-FW/10_Projeto-Hair-day/server.json --port 3333"
+Comando para iniciar a simulador de servidor do pacote json-server, apontando para o arquivo
+'server.json' na porta 3333. O qual as chaves são as rotas. Ex.:
+
+{
+    users: ['ana','beto','claudio']
+}
+
+A rota de usuários será http://localhost:3333/users
+
+
+2.: "build-hairday": "webpack --watch ./FULLSTACK/5_JavaScript/3_Antes-do-FW/10_Projeto-Hair-day/main.js"
+Builda/compila o projeto com o webpack
+
+3.: "dev-hairday": "webpack serve"
+Starta/serve o projeto front com o webpack
+
+
+
+Basicamente, tem que buildar, depois iniciar a API fake e depois startar o front buildado:
+
+npm run build-hairday
+npm run server-hairday         // terminal 1
+npm run dev-hairday            // terminal 2
+

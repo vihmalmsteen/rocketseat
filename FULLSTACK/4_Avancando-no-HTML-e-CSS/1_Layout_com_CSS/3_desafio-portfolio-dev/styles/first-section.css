@@ -1,0 +1,101 @@
+#first-section {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-image: url(../assets/bg.png);
+    background-size: cover;
+}
+
+#first-section .imgContainer {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+#first-section .userImgs {
+    position: relative;
+}
+
+#first-section .userImgs img:nth-child(1) {
+    width: 128px;
+    height: 128px;
+    object-fit: cover;
+    border: 2px solid;
+    border-color: var(--red);
+    border-radius: 50%;
+}
+
+#first-section .userImgs img:nth-child(2) {
+    position: absolute;
+    bottom: 0;
+    right: 700px;
+}
+
+#first-section a img {
+    cursor: pointer;
+    transition: 0.1s;
+    margin-top: 20px;
+}
+
+#first-section a img:hover {
+    transform: scale(1.1);
+    transition: 0.1s;
+    
+}
+
+#first-section a img:active {
+    transform: scale(0.9);
+    transition: 0.1s;
+}
+
+#first-section .container p:nth-child(1) {
+    font-family: var(--font-family-inconsolata);
+    line-height: var(--subtitle-line-height);
+    font-size: var(--subtitle--size);
+    color: var(--gray-500);
+}
+
+#first-section h1 {
+    font-family: var(--font-family-asap);
+    line-height: var(--title-line-height-lg);
+    font-size: var(--title-size-lg);
+    font-weight: var(--title-weight-lg);
+    color: var(--gray-600);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#first-section .container p:nth-child(3) {
+    color: var(--gray-400);
+    font-size: var(--subtitle--size);
+    line-height: var(--text-sm-line-height);
+}
+
+#first-section .tecs {
+    display: flex;   
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#first-section ul {
+    display: flex;
+    gap: 16px;
+}
+
+#first-section li {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    align-items: center;
+    border: 1px solid;
+    border-radius: 999px;
+    width: 114px;
+    height: 40px;
+    background-color: var(--gray-300);
+    color: var(--gray-500);
+    font-size: var(--text-md-size);
+}
+

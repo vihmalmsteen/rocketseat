@@ -1,0 +1,29 @@
+# dependências
+node_modules/
+
+# variáveis de ambiente (use .env.example como modelo)
+.env
+.env.*
+!.env.example
+!.env-example
+
+# bancos locais gerados por migrations/seeds
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# uploads locais (a pasta é mantida via .gitkeep)
+**/tmp/uploads/*
+!**/tmp/uploads/.gitkeep
+
+# builds gerados (apenas os da raiz; os de cada projeto ficam como estão)
+/dist/
+coverage/
+
+# editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

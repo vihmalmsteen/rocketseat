@@ -1,0 +1,365 @@
+{
+    "info": {
+        "_postman_id": "028c10d3-9c92-46db-91ff-b10b94e94cab",
+        "name": "RestaurantAPI",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+        "description": ""
+    },
+    "item": [
+        {
+            "name": "products GET",
+            "request": {
+                "method": "POST",
+                "url": {
+                    "raw": "localhost:3333/products",
+                    "path": [
+                        "products"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                },
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n  \"name\":\"vitor\", \n  \"email\":\"vitor@email.com\"\n}"
+                }
+            }
+        },
+        {
+            "name": "products SHOW",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "localhost:3333/products/28",
+                    "path": [
+                        "products",
+                        "28"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                }
+            }
+        },
+        {
+            "name": "products POST",
+            "request": {
+                "method": "POST",
+                "url": {
+                    "raw": "localhost:3333/products",
+                    "path": [
+                        "products"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                },
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n  \"name\":\"Feijoada da casa\",\n  \"price\":120.55\n}"
+                }
+            }
+        },
+        {
+            "name": "products DELETE",
+            "request": {
+                "method": "DELETE",
+                "url": {
+                    "raw": "localhost:3333/products/37",
+                    "path": [
+                        "products",
+                        "37"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                }
+            }
+        },
+        {
+            "name": "products PUT",
+            "request": {
+                "method": "PUT",
+                "url": {
+                    "raw": "localhost:3333/products/26",
+                    "path": [
+                        "products",
+                        "26"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                },
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n  \"name\": \"Nhoque 4 queijos\",\n  \"price\": 52.90\n}"
+                }
+            }
+        },
+        {
+            "name": "tables GET",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "localhost:3333/tables",
+                    "path": [
+                        "tables"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                }
+            }
+        },
+        {
+            "name": "tables POST",
+            "request": {
+                "method": "POST",
+                "url": {
+                    "raw": "localhost:3333/tables",
+                    "path": [
+                        "tables"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                },
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n  \"table_number\":6\n}"
+                }
+            }
+        },
+        {
+            "name": "tables DELETE",
+            "request": {
+                "method": "DELETE",
+                "url": {
+                    "raw": "localhost:3333/tables/7",
+                    "path": [
+                        "tables",
+                        "7"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                }
+            }
+        },
+        {
+            "name": "tables PUT",
+            "request": {
+                "method": "PUT",
+                "url": {
+                    "raw": "localhost:3333/tables/5",
+                    "path": [
+                        "tables",
+                        "5"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                },
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n  \"table_number\":5\n}"
+                }
+            }
+        },
+        {
+            "name": "sessions GET",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "localhost:3333/sessions",
+                    "path": [
+                        "sessions"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                }
+            }
+        },
+        {
+            "name": "sessions POST",
+            "request": {
+                "method": "POST",
+                "url": {
+                    "raw": "localhost:3333/sessions",
+                    "path": [
+                        "sessions"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                },
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n  \"table_id\":5\n}"
+                }
+            }
+        },
+        {
+            "name": "sessions PATCH",
+            "request": {
+                "method": "PATCH",
+                "url": {
+                    "raw": "localhost:3333/sessions/2",
+                    "path": [
+                        "sessions",
+                        "2"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                }
+            }
+        },
+        {
+            "name": "orders GET",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "localhost:3333/orders/3",
+                    "path": [
+                        "orders",
+                        "3"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                }
+            }
+        },
+        {
+            "name": "orders total SHOW",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "localhost:3333/orders/show/2",
+                    "path": [
+                        "orders",
+                        "show",
+                        "2"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                }
+            }
+        },
+        {
+            "name": "orders POST",
+            "request": {
+                "method": "POST",
+                "url": {
+                    "raw": "localhost:3333/orders/",
+                    "path": [
+                        "orders"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                },
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n  \"session_id\":3,\n  \"product_id\":[28],\n  \"quantity\":[1]\n}"
+                }
+            }
+        },
+        {
+            "name": "orders DELETE",
+            "request": {
+                "method": "DELETE",
+                "url": {
+                    "raw": "localhost:3333/orders/1",
+                    "path": [
+                        "orders",
+                        "1"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                }
+            }
+        },
+        {
+            "name": "orders PUT",
+            "request": {
+                "method": "PUT",
+                "url": {
+                    "raw": "localhost:3333/orders/1",
+                    "path": [
+                        "orders",
+                        "1"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3333"
+                },
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n  \"session_id\":1,\n  \"product_id\":28,\n  \"quantity\":1,\n  \"price\":50\n}"
+                }
+            }
+        }
+    ]
+}

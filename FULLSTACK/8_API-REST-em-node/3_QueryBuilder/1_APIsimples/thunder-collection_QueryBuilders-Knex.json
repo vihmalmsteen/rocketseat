@@ -1,0 +1,86 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "QueryBuilders-Knex",
+    "collectionId": "6a09b40b-ffad-4e35-b03e-ece805ed929e",
+    "dateExported": "2024-11-17T02:51:18.650Z",
+    "version": "1.2",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "148c7c08-89dd-4abf-8295-b984aacfe902",
+            "colId": "6a09b40b-ffad-4e35-b03e-ece805ed929e",
+            "containerId": "",
+            "name": "POST",
+            "url": "localhost:3333/courses",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2024-11-14T02:10:28.845Z",
+            "modified": "2024-11-14T02:10:28.845Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\r\n  \"name\": \"HTML\",\r\n  \"description\": \"frontend master\"\r\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "3bc78561-6576-4a22-a3ae-1614899ee33d",
+            "colId": "6a09b40b-ffad-4e35-b03e-ece805ed929e",
+            "containerId": "",
+            "name": "INDEX",
+            "url": "localhost:3333/courses",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2024-11-14T02:21:03.451Z",
+            "modified": "2024-11-14T02:21:03.451Z",
+            "headers": []
+        },
+        {
+            "_id": "99a13464-4361-44ba-af7d-7f53197c97e1",
+            "colId": "6a09b40b-ffad-4e35-b03e-ece805ed929e",
+            "containerId": "",
+            "name": "PUT",
+            "url": "localhost:3333/courses/1",
+            "method": "PUT",
+            "sortNum": 30000,
+            "created": "2024-11-14T02:24:11.144Z",
+            "modified": "2024-11-14T02:24:11.144Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"name\":\"typescript\",\n  \"description\":\"Mastering the code\"\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "54b7f231-bb2d-4722-9801-eef4efdbb75e",
+            "colId": "6a09b40b-ffad-4e35-b03e-ece805ed929e",
+            "containerId": "",
+            "name": "POST modules",
+            "url": "localhost:3333/modules",
+            "method": "POST",
+            "sortNum": 40000,
+            "created": "2024-11-16T22:44:46.088Z",
+            "modified": "2024-11-16T22:44:46.088Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "[\n  {\n    \"name\":\"Postgres\",\n    \"description\":\"Banco de dados\",\n    \"course_id\":9\n  },\n  {\n    \"name\":\"MySQL\",\n    \"description\":\"Banco de dados\",\n    \"course_id\":9\n  },\n  {\n    \"name\":\"SQLite\",\n    \"description\":\"Banco de dados\",\n    \"course_id\":9\n  }\n]",
+                "form": []
+            }
+        },
+        {
+            "_id": "d20677e0-9f09-4241-8d70-6902927fc5d4",
+            "colId": "6a09b40b-ffad-4e35-b03e-ece805ed929e",
+            "containerId": "",
+            "name": "GET join",
+            "url": "localhost:3333/modules/9",
+            "method": "GET",
+            "sortNum": 50000,
+            "created": "2024-11-16T22:45:07.768Z",
+            "modified": "2024-11-16T22:45:07.768Z",
+            "headers": []
+        }
+    ],
+    "ref": "9CrFiRTj8vlGIp8yp86arrJNbpps5HkqyvqFz0Utv_EDklM1bUYaLQEWx0AgQ3oygq41Pnsk95N8kfqPqhe0gw"
+}

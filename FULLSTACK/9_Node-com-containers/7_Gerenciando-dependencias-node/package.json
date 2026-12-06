@@ -1,0 +1,11 @@
+{
+  "name": "7_gerenciando-dependencias-node",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "license": "ISC",
+  "dependencies": {
+    "express": "4.21",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

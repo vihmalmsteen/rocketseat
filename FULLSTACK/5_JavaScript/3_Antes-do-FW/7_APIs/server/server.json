@@ -1,0 +1,34 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "mouse",
+      "price": 100.99
+    },
+    {
+      "id": "2",
+      "name": "teclado",
+      "price": 200.5
+    },
+    {
+      "id": "3",
+      "name": "monitor",
+      "price": 300
+    },
+    {
+      "id": "1730386744541",
+      "name": "ventoinha",
+      "price": "60"
+    },
+    {
+      "id": "1730387002855",
+      "name": "GPU",
+      "price": "1200"
+    },
+    {
+      "id": "1730387081685",
+      "name": "ram",
+      "price": "500"
+    }
+  ]
+}

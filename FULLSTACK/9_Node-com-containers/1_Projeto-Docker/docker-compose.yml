@@ -1,0 +1,29 @@
+version: '3.9'                             # versão da especificação do Docker Compose que está sendo usada
+
+
+services:                                  # Define os contêineres que compõem a aplicação. Cada contêiner é chamado de "serviço".
+  app:                                     # Serviço 1, cujo nome do serviço para a aplicação Node.js é "app".
+    build:                                 # Especifica como construir a imagem para o serviço
+      context: .                           # O diretório onde o Docker irá procurar o Dockerfile e todos os arquivos necessários. Neste caso, . refere-se ao diretório atual onde o docker-compose.yml está localizado.
+      dockerfile: Dockerfile               # O nome do arquivo Dockerfile a ser usado para construir a imagem. O nome padrão é Dockerfile, portanto, esta linha é opcional se o arquivo estiver com esse nome.
+    image: nodejs                          # Nome da imagem do contêiner
+    container_name: app                    # Um nome personalizado para o contêiner que será criado
+    ports:                                 # Especifica o mapeamento XXXX:YYYY de portas entre a máquina host (XXXX) e o contêiner (YYYY). 
+      - "3333:3333"                        # Neste caso, a porta 3333 do contêiner será acessível na porta 3333 do host.
+    depends_on:                            # Indica que o serviço app depende do serviço postgres. Isso garante que o contêiner postgres seja iniciado antes do contêiner app, embora não garanta que o banco de dados esteja pronto para uso.
+      - postgres
+    
+  postgres:                                # Serviço 2, cujo nome do serviço para o banco de dados PostgreSQL é "postgres".
+    image: postgres                        # Usará a imagem oficial do PostgreSQL a partir do Docker Hub, uma vez que "build" não foi usado.
+    container_name: postgres               # Um nome personalizado para o contêiner que será criado
+    ports:                                 # Especifica o mapeamento de portas entre a máquina host (XXXX) e o contêiner
+      - "5432:5432"                        # Aqui, o serviço mapeia a porta 5432 (porta padrão do PostgreSQL) do contêiner para a porta 5432 do host, possibilitando conexões externas ao banco de dados.
+    environment:                           # Define variáveis de ambiente que são passadas para o contêiner no momento da inicialização
+      POSTGRES_USER: docker                # Nome de usuário do banco de dados
+      POSTGRES_PASSWORD: docker            # Senha do usuário do banco de dados
+      POSTGRES_DB: api                     # Nome do banco de dados a ser criado na inicialização
+    volumes:                               # Define volumes para armazenar dados do banco de dados
+      - database:/var/lib/postgresql/data  # Um volume chamado database é mapeado para /var/lib/postgresql/data, que é o local onde o PostgreSQL armazena seus dados. Isso significa que os dados do banco de dados serão persistidos mesmo que o contêiner seja removido ou parado.
+
+volumes:                                   # Define volumes que podem ser usados por um ou mais serviços.
+  database:                                # O volume database é definido, mas você não precisa especificar um caminho se só estiver usando um volume gerenciável pelo Docker. O Docker vai criar um volume vazio persistente para você.

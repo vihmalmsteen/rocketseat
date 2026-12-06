@@ -1,0 +1,19 @@
+ROLAGEM COM CLICK EM ELEMENTO - Como Funciona
+
+
+HTML: 
+Criamos uma navegação com links que apontam para diferentes seções da página, 
+cada uma com um ID único.
+
+CSS: 
+Definimos um estilo básico para o corpo e as seções para termos um layout mais claro.
+
+JavaScript: 
+Adicionamos um evento de clique a cada link que impede o comportamento padrão 
+(que seria pular diretamente para a seção) e, em vez disso, usamos o método scrollIntoView 
+com a opção de rolagem suave.
+
+Ao clicar em qualquer link no menu de navegação, a página deve rolar suavemente 
+para a seção correspondente. Você pode testar isso em um arquivo HTML local ou 
+em um ambiente de desenvolvimento da web.
+

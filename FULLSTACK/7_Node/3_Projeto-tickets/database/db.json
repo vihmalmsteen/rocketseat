@@ -1,0 +1,24 @@
+{
+  "tickets": [
+    {
+      "id": "23ba1f5c-b417-4f7c-8d89-d0ef24b0e0b5",
+      "equipment": "Fonte",
+      "description": "Queimada por mal uso",
+      "user_name": "Fufu Xixi",
+      "status": "closed",
+      "created_at": "2024-11-11T01:15:36.412Z",
+      "updated_at": "2024-11-11T01:15:36.412Z",
+      "solution": "Eq limpado"
+    },
+    {
+      "id": "3c4a6cec-d924-473d-880f-9a01f808467e",
+      "equipment": "Impressora",
+      "description": "Não imprime",
+      "user_name": "Calígola",
+      "status": "closed",
+      "created_at": "2024-11-11T01:22:29.184Z",
+      "updated_at": "2024-11-11T01:22:29.184Z",
+      "solution": "Eq limpado"
+    }
+  ]
+}
